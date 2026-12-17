@@ -1,0 +1,62 @@
+{
+  "name": "tracksmith",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run tests/unit",
+    "dev": "vite --strictPort",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:watch": "vitest tests/unit",
+    "test:e2e": "playwright test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "server": "node server/index.js",
+    "server:dev": "node --watch server/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MDGSpace-SoC-D-2026/TrackSmith.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/MDGSpace-SoC-D-2026/TrackSmith/issues"
+  },
+  "homepage": "https://github.com/MDGSpace-SoC-D-2026/TrackSmith#readme",
+  "private": true,
+  "engines": {
+    "node": "24.23.0"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "chart.js": "4.6.3",
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "idb": "8.0.4",
+    "stats.js": "0.17.0",
+    "three": "0.187.0",
+    "ws": "8.23.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.0",
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.5",
+    "@types/stats.js": "0.17.4",
+    "@types/supertest": "7.2.1",
+    "@types/three": "0.187.0",
+    "@types/ws": "8.18.2",
+    "eslint": "10.17.0",
+    "fake-indexeddb": "6.2.9",
+    "globals": "17.15.0",
+    "prettier": "3.10.3",
+    "supertest": "7.3.2",
+    "vite": "8.4.4",
+    "vitest": "5.1.2"
+  }
+}
