@@ -12,3 +12,15 @@ playwright/.cache/
 Thumbs.db
 *.blend1
 *.blend2
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.pidb
+*.unitypackage
