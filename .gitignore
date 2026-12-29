@@ -24,3 +24,7 @@ Thumbs.db
 *.sln
 *.pidb
 *.unitypackage
+
+.vs/
+.vsconfig
+*.slnx
