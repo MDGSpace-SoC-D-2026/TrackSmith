@@ -1,14 +1,25 @@
+# unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.vs/
+.vscode/
+.vsconfig
+*.csproj
+*.sln
+*.slnx
+*.unitypackage
+
+# web
 node_modules/
 dist/
-coverage/
-test-results/
-playwright-report/
-playwright/.cache/
 .env
-.env.*
-!.env.example
+
+# sys
 *.log
 .DS_Store
 Thumbs.db
-*.blend1
-*.blend2
